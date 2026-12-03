@@ -2,8 +2,8 @@
 
 A centralized, responsive web platform designed to streamline community communication, event participation, problem tracking, and volunteer coordination for barangays, neighborhood associations, schools, and civic non-profits.
 
-- **Live Deployment:** [YOUR_VERCEL_APP_URL_HERE](YOUR_VERCEL_APP_URL_HERE)
-- **Repository:** [https://github.com/azuyam/CS221-Final-Laboratory-Project-Community-Hub](https://github.com/azuyam/CS221-Final-Laboratory-Project-Community-Hub)
+- **Live Deployment:** https://cs-221-final-laboratory-project-community-3yy2qr8dm-azuyam.vercel.app?_vercel_share=z3ZzQY4V4zehib1XqjE3ztldcqSApS5h
+- **Repository:** https://github.com/azuyam/CS221-Final-Laboratory-Project-Community-Hub
 - **Course:** CS221 - Web Design and Development 2 (Final Laboratory Project)
 
 ---
