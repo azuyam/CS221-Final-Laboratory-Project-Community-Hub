@@ -124,11 +124,3 @@ Database Name: `communityhub`
     Bash
 
     npm run build
-
-Code
-
-Commit this updated file:
-```bash
-git add README.md
-git commit -m "Phase 6: Update comprehensive project documentation in README"
-git push origin main
